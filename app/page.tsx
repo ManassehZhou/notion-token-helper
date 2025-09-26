@@ -13,7 +13,7 @@ import Link from "next/link"
 import { useState, useEffect } from "react"
 
 export default function HomePage() {
-  const [useCustomCredentials, setUseCustomCredentials] = useState(false)
+  const [useCustomCredentials, setUseCustomCredentials] = useState(true)
   const [customClientId, setCustomClientId] = useState("")
   const [customClientSecret, setCustomClientSecret] = useState("")
 
